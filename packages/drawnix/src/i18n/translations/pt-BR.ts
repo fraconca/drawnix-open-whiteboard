@@ -94,7 +94,7 @@ const ptBRTranslations: Translations = {
   'menu.github': 'GitHub',
 
   // Dialog translations
-  'dialog.mermaid.title': 'Mermaid para Drawnix',
+  'dialog.mermaid.title': 'Mermaid para lousa',
   'dialog.mermaid.description': 'Atualmente suporta',
   'dialog.mermaid.flowchart': 'fluxogramas',
   'dialog.mermaid.sequence': 'diagramas de sequência',
@@ -112,8 +112,8 @@ const ptBRTranslations: Translations = {
   'dialog.error.loadMermaid': 'Falha ao carregar a biblioteca Mermaid',
 
   // Extra tools menu items
-  'extraTools.mermaidToDrawnix': 'Mermaid para Drawnix',
-  'extraTools.markdownToDrawnix': 'Markdown para Drawnix',
+  'extraTools.mermaidToDrawnix': 'Mermaid para lousa',
+  'extraTools.markdownToDrawnix': 'Markdown para lousa',
 
   // Clean confirm dialog
   'cleanConfirm.title': 'Limpar Quadro',
@@ -176,7 +176,7 @@ const ptBRTranslations: Translations = {
   'mind.centralText': 'Tópico Central',
   'mind.abstractNodeText': 'Resumo',
 
-  'tutorial.title': 'Drawnix',
+  'tutorial.title': 'lousa',
   'tutorial.description':
     'Quadro branco tudo-em-um, com mapas mentais, fluxogramas, desenho livre e mais',
   'tutorial.dataDescription': 'Todos os dados ficam salvos localmente no seu navegador',

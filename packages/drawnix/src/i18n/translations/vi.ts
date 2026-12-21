@@ -96,7 +96,7 @@ const viTranslations: Translations = {
   'menu.github': 'GitHub',
 
   // Dialog translations
-  'dialog.mermaid.title': 'Mermaid sang Drawnix',
+  'dialog.mermaid.title': 'Mermaid sang lousa',
   'dialog.mermaid.description': 'Hiện hỗ trợ',
   'dialog.mermaid.flowchart': 'lưu đồ',
   'dialog.mermaid.sequence': 'biểu đồ tuần tự',
@@ -114,8 +114,8 @@ const viTranslations: Translations = {
   'dialog.error.loadMermaid': 'Không thể tải thư viện Mermaid',
 
   // Extra tools menu items
-  'extraTools.mermaidToDrawnix': 'Mermaid sang Drawnix',
-  'extraTools.markdownToDrawnix': 'Markdown sang Drawnix',
+  'extraTools.mermaidToDrawnix': 'Mermaid sang lousa',
+  'extraTools.markdownToDrawnix': 'Markdown sang lousa',
 
   // Clean confirm dialog
   'cleanConfirm.title': 'Xóa bảng',
@@ -178,7 +178,7 @@ const viTranslations: Translations = {
   'mind.centralText': 'Chủ đề trung tâm',
   'mind.abstractNodeText': 'Tóm tắt',
 
-  'tutorial.title': 'DPIT Draw MindMap',
+  'tutorial.title': 'lousa',
   'tutorial.description':
     'Bảng trắng tất cả trong một, bao gồm sơ đồ tư duy, lưu đồ, vẽ tự do và hơn thế nữa',
   'tutorial.dataDescription': 'Tất cả dữ liệu được lưu trữ cục bộ trong trình duyệt của bạn',
