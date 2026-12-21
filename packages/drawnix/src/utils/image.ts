@@ -1,5 +1,5 @@
 import { getSelectedElements, PlaitBoard, toSvgData } from '@plait/core';
-import { base64ToBlob, boardToImage, download } from './common';
+import { base64ToBlob, boardToImage, download, lousaFileName } from './common';
 import { fileOpen } from '../data/filesystem';
 import { IMAGE_MIME_TYPES } from '../constants';
 import { insertImage } from '../data/image';
@@ -112,7 +112,7 @@ export const saveAsSvg = (board: PlaitBoard) => {
     exportTransparent,
     selectedElements.length > 0 ? selectedElements : undefined
   ).then((blob) => {
-    const imageName = `drawnix-${new Date().getTime()}.svg`;
+    const imageName = lousaFileName('svg');
     download(blob, imageName);
   });
 };
@@ -126,8 +126,7 @@ export const saveAsPng = (board: PlaitBoard) => {
     selectedElements.length > 0 ? selectedElements : undefined
   ).then((imageBlob) => {
     if (imageBlob) {
-      const ext = 'png';
-      const imageName = `drawnix-${new Date().getTime()}.${ext}`;
+      const imageName = lousaFileName('png');
       download(imageBlob, imageName);
     }
   });

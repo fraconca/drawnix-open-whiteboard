@@ -129,6 +129,9 @@ const arTranslations: Translations = {
     'يتولى Flávio Conca صيانة lousa، وقد نشأت من Drawnix، مشروع مفتوح المصدر من Plait Board، بموجب ترخيص MIT. شكرًا لمن بنى الأساس.',
   'about.originalCode': 'الكود الأصلي (Drawnix، Plait Board)',
   'about.close': 'إغلاق',
+  'about.linkedin': 'Flávio Conca على LinkedIn',
+  'about.moreInfo': 'اعرف المزيد',
+  'about.changelog': 'سجل التحديثات',
   'templates.title': 'قوالب جاهزة',
   'templates.description':
     'اختر قالبًا للبدء. يُضاف إلى اللوحة الحالية دون حذف أي شيء، ويمكنك تحريره بحرية. محتوى القالب بالبرتغالية.',

@@ -131,6 +131,9 @@ const ruTranslations: Translations = {
     'lousa поддерживается Flávio Conca и выросла из Drawnix, открытого проекта Plait Board под лицензией MIT. Спасибо тем, кто построил основу.',
   'about.originalCode': 'Исходный код (Drawnix, Plait Board)',
   'about.close': 'Закрыть',
+  'about.linkedin': 'Flávio Conca в LinkedIn',
+  'about.moreInfo': 'Подробнее',
+  'about.changelog': 'История обновлений',
   'templates.title': 'Готовые шаблоны',
   'templates.description':
     'Выберите шаблон для начала. Он добавляется на текущую доску, ничего не стирая, и свободно редактируется. Содержимое шаблона на португальском.',

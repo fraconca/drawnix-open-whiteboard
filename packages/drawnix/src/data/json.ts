@@ -3,6 +3,7 @@ import { MIME_TYPES, VERSIONS } from '../constants';
 import { fileOpen, fileSave, type FileSystemHandle } from './filesystem';
 import { DrawnixExportedData, DrawnixExportedType } from './types';
 import { loadFromBlob, normalizeFile } from './blob';
+import { lousaFileName } from '../utils/common';
 
 export type DrawnixFileHandle = FileSystemHandle | null;
 
@@ -10,10 +11,10 @@ type FileWithHandle = File & {
   handle?: FileSystemHandle;
 };
 
-export const getDefaultName = () => {
-  const time = new Date().getTime();
-  return time.toString();
-};
+// Nome padrão do arquivo do quadro, em português e com data:
+// lousa-2026-12-21-1917 (a extensão .drawnix é acrescentada ao salvar,
+// mantendo a compatibilidade de abertura).
+export const getDefaultName = () => lousaFileName('drawnix').replace(/\.drawnix$/, '');
 
 export const saveAsJSON = async (board: PlaitBoard, name: string = getDefaultName()) => {
   return saveJSON(board, null, name);
@@ -32,7 +33,7 @@ export const saveJSON = async (
   const fileHandle = await fileSave(blob, {
     name,
     extension: 'drawnix',
-    description: 'Drawnix file',
+    description: 'Arquivo da lousa',
     fileHandle: existingFileHandle,
   });
   return { fileHandle };
@@ -40,7 +41,7 @@ export const saveJSON = async (
 
 export const loadFromJSON = async (board: PlaitBoard) => {
   const file = await fileOpen({
-    description: 'Drawnix files',
+    description: 'Arquivos da lousa',
     // ToDo: Be over-permissive until https://bugs.webkit.org/show_bug.cgi?id=34442
     // gets resolved. Else, iOS users cannot open `.drawnix` files.
     // extensions: ["json", "drawnix", "png", "svg"],

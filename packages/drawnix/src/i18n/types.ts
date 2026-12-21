@@ -132,6 +132,9 @@ export interface Translations {
   'about.credit': string;
   'about.originalCode': string;
   'about.close': string;
+  'about.linkedin': string;
+  'about.moreInfo': string;
+  'about.changelog': string;
   'templates.title': string;
   'templates.description': string;
   'templates.mindMap.name': string;

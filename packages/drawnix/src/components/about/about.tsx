@@ -27,6 +27,24 @@ export const AboutDialog = ({ container }: { container: HTMLElement | null }) =>
             {t('about.originalCode')}
           </a>
         </p>
+        <p className="about__description">
+          <a
+            className="about__link"
+            href="https://www.linkedin.com/in/flavio-conca"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {t('about.linkedin')}
+          </a>
+          {' · '}
+          <a className="about__link" href="/sobre">
+            {t('about.moreInfo')}
+          </a>
+          {' · '}
+          <a className="about__link" href="/changelog">
+            {t('about.changelog')}
+          </a>
+        </p>
         <div className="about__actions">
           <button
             className="about__button"
