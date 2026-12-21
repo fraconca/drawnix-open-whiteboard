@@ -98,6 +98,7 @@ export interface Translations {
   'menu.exportImage.jpg': string;
   'menu.cleanBoard': string;
   'menu.about': string;
+  'menu.templates': string;
 
   // Dialog translations
   'dialog.mermaid.title': string;
@@ -131,6 +132,18 @@ export interface Translations {
   'about.credit': string;
   'about.originalCode': string;
   'about.close': string;
+  'templates.title': string;
+  'templates.description': string;
+  'templates.mindMap.name': string;
+  'templates.mindMap.description': string;
+  'templates.flowchart.name': string;
+  'templates.flowchart.description': string;
+  'templates.orgChart.name': string;
+  'templates.orgChart.description': string;
+  'templates.taskBoard.name': string;
+  'templates.taskBoard.description': string;
+  'templates.error': string;
+  'templates.close': string;
 
   // Link popup items
   'popupLink.delLink': string;

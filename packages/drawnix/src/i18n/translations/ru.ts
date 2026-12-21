@@ -94,6 +94,7 @@ const ruTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Очистить доску',
   'menu.about': 'О программе',
+  'menu.templates': 'Шаблоны',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid в lousa',
@@ -130,6 +131,20 @@ const ruTranslations: Translations = {
     'lousa поддерживается Flávio Conca и выросла из Drawnix, открытого проекта Plait Board под лицензией MIT. Спасибо тем, кто построил основу.',
   'about.originalCode': 'Исходный код (Drawnix, Plait Board)',
   'about.close': 'Закрыть',
+  'templates.title': 'Готовые шаблоны',
+  'templates.description':
+    'Выберите шаблон для начала. Он добавляется на текущую доску, ничего не стирая, и свободно редактируется. Содержимое шаблона на португальском.',
+  'templates.mindMap.name': 'Ментальная карта',
+  'templates.mindMap.description': 'Центральная тема: идеи, задачи, сроки и ответственные.',
+  'templates.flowchart.name': 'Блок-схема',
+  'templates.flowchart.description':
+    'Начало, процесс, решение и конец, с возвратом, если не работает.',
+  'templates.orgChart.name': 'Оргструктура',
+  'templates.orgChart.description': 'Руководство, координация и команды.',
+  'templates.taskBoard.name': 'Доска задач',
+  'templates.taskBoard.description': 'Сделать, в работе и готово, с примерами карточек.',
+  'templates.error': 'Не удалось вставить шаблон. Попробуйте ещё раз.',
+  'templates.close': 'Закрыть',
 
   // Link popup items
   'popupLink.delLink': 'Удалить ссылку',

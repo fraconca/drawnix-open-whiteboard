@@ -93,6 +93,7 @@ const arTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'مسح اللوحة',
   'menu.about': 'حول',
+  'menu.templates': 'القوالب',
 
   // Dialog translations
   'dialog.mermaid.title': 'من Mermaid إلى lousa',
@@ -128,6 +129,19 @@ const arTranslations: Translations = {
     'يتولى Flávio Conca صيانة lousa، وقد نشأت من Drawnix، مشروع مفتوح المصدر من Plait Board، بموجب ترخيص MIT. شكرًا لمن بنى الأساس.',
   'about.originalCode': 'الكود الأصلي (Drawnix، Plait Board)',
   'about.close': 'إغلاق',
+  'templates.title': 'قوالب جاهزة',
+  'templates.description':
+    'اختر قالبًا للبدء. يُضاف إلى اللوحة الحالية دون حذف أي شيء، ويمكنك تحريره بحرية. محتوى القالب بالبرتغالية.',
+  'templates.mindMap.name': 'خريطة ذهنية',
+  'templates.mindMap.description': 'موضوع مركزي مع الأفكار والمهام والمواعيد والمسؤولين.',
+  'templates.flowchart.name': 'مخطط تدفق',
+  'templates.flowchart.description': 'البداية والعملية والقرار والنهاية، مع العودة عند عدم النجاح.',
+  'templates.orgChart.name': 'هيكل تنظيمي',
+  'templates.orgChart.description': 'الإدارة والتنسيق والفرق.',
+  'templates.taskBoard.name': 'لوحة مهام',
+  'templates.taskBoard.description': 'للتنفيذ وقيد التنفيذ وتم، مع بطاقات مثال.',
+  'templates.error': 'تعذر إدراج القالب. حاول مرة أخرى.',
+  'templates.close': 'إغلاق',
 
   // Link popup items
   'popupLink.delLink': 'حذف الرابط',

@@ -94,6 +94,7 @@ const viTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Xóa bảng',
   'menu.about': 'Giới thiệu',
+  'menu.templates': 'Mẫu',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid sang lousa',
@@ -129,6 +130,21 @@ const viTranslations: Translations = {
     'lousa được duy trì bởi Flávio Conca và phát triển từ Drawnix, dự án mã nguồn mở của Plait Board, theo giấy phép MIT. Cảm ơn những người đã xây dựng nền tảng.',
   'about.originalCode': 'Mã nguồn gốc (Drawnix, Plait Board)',
   'about.close': 'Đóng',
+  'templates.title': 'Mẫu có sẵn',
+  'templates.description':
+    'Chọn một mẫu để bắt đầu. Mẫu được thêm vào bảng hiện tại mà không xóa gì cả, và bạn có thể chỉnh sửa tự do. Nội dung mẫu bằng tiếng Bồ Đào Nha.',
+  'templates.mindMap.name': 'Sơ đồ tư duy',
+  'templates.mindMap.description':
+    'Chủ đề trung tâm với ý tưởng, nhiệm vụ, hạn chót và người phụ trách.',
+  'templates.flowchart.name': 'Lưu đồ',
+  'templates.flowchart.description':
+    'Bắt đầu, quy trình, quyết định và kết thúc, quay lại khi chưa được.',
+  'templates.orgChart.name': 'Sơ đồ tổ chức',
+  'templates.orgChart.description': 'Ban lãnh đạo, điều phối và các đội.',
+  'templates.taskBoard.name': 'Bảng công việc',
+  'templates.taskBoard.description': 'Cần làm, đang làm và đã xong, kèm thẻ ví dụ.',
+  'templates.error': 'Không thể chèn mẫu. Vui lòng thử lại.',
+  'templates.close': 'Đóng',
 
   // Link popup items
   'popupLink.delLink': 'Xóa liên kết',

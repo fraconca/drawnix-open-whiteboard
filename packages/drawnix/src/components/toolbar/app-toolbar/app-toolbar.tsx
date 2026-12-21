@@ -20,6 +20,7 @@ import {
   SaveAsFile,
   SaveAsImage,
   SaveToFile,
+  Templates,
 } from './app-menu-items';
 import { LanguageSwitcherMenu } from './language-switcher-menu';
 import Menu from '../../menu/menu';
@@ -72,6 +73,7 @@ export const AppToolbar = () => {
               <CleanBoard></CleanBoard>
               <MenuSeparator />
               <LanguageSwitcherMenu />
+              <Templates />
               <About />
             </Menu>
           </PopoverContent>

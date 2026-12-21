@@ -94,6 +94,7 @@ const zhTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': '清除画布',
   'menu.about': '关于',
+  'menu.templates': '模板',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid 转 lousa',
@@ -129,6 +130,19 @@ const zhTranslations: Translations = {
     'lousa 由 Flávio Conca 维护，源自 Plait Board 的开源项目 Drawnix，采用 MIT 许可证。感谢构建这一基础的人们。',
   'about.originalCode': '原始代码（Drawnix，Plait Board）',
   'about.close': '关闭',
+  'templates.title': '现成模板',
+  'templates.description':
+    '选择一个模板开始。它会添加到当前画板，不会删除已有内容，可自由编辑。模板内容为葡萄牙语。',
+  'templates.mindMap.name': '思维导图',
+  'templates.mindMap.description': '中心主题，包含想法、任务、期限和负责人。',
+  'templates.flowchart.name': '流程图',
+  'templates.flowchart.description': '开始、过程、判断和结束，不通过时返回。',
+  'templates.orgChart.name': '组织结构图',
+  'templates.orgChart.description': '领导、协调和团队。',
+  'templates.taskBoard.name': '任务看板',
+  'templates.taskBoard.description': '待办、进行中和已完成，附示例卡片。',
+  'templates.error': '无法插入模板，请重试。',
+  'templates.close': '关闭',
 
   // Link popup items
   'popupLink.delLink': '移除连结',
