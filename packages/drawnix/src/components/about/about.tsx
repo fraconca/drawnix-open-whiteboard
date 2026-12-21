@@ -1,0 +1,44 @@
+import { Dialog, DialogContent } from '../dialog/dialog';
+import { useDrawnix } from '../../hooks/use-drawnix';
+import './about.scss';
+import { useI18n } from '../../i18n';
+
+export const AboutDialog = ({ container }: { container: HTMLElement | null }) => {
+  const { appState, setAppState } = useDrawnix();
+  const { t } = useI18n();
+  return (
+    <Dialog
+      open={appState.openAbout}
+      onOpenChange={(open) => {
+        setAppState({ ...appState, openAbout: open });
+      }}
+    >
+      <DialogContent className="about" container={container}>
+        <h2 className="about__title">{t('about.title')}</h2>
+        <p className="about__description">{t('about.description')}</p>
+        <p className="about__description">{t('about.credit')}</p>
+        <p className="about__description">
+          <a
+            className="about__link"
+            href="https://github.com/plait-board/drawnix"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {t('about.originalCode')}
+          </a>
+        </p>
+        <div className="about__actions">
+          <button
+            className="about__button"
+            autoFocus
+            onClick={() => {
+              setAppState({ ...appState, openAbout: false });
+            }}
+          >
+            {t('about.close')}
+          </button>
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+};

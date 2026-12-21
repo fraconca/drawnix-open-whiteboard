@@ -92,7 +92,7 @@ const arTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'مسح اللوحة',
-  'menu.github': 'غيت هب',
+  'menu.about': 'حول',
 
   // Dialog translations
   'dialog.mermaid.title': 'من Mermaid إلى lousa',
@@ -121,6 +121,13 @@ const arTranslations: Translations = {
   'cleanConfirm.description': 'سيؤدي هذا إلى مسح اللوحة بالكامل. هل تريد المتابعة؟',
   'cleanConfirm.cancel': 'إلغاء',
   'cleanConfirm.ok': 'موافق',
+  'about.title': 'lousa',
+  'about.description':
+    'لوحة بيضاء مفتوحة بالبرتغالية، للرسم والخرائط الذهنية والمخططات الانسيابية مباشرة في المتصفح، دون تسجيل. يُحفظ عملك في متصفحك.',
+  'about.credit':
+    'يتولى Flávio Conca صيانة lousa، وقد نشأت من Drawnix، مشروع مفتوح المصدر من Plait Board، بموجب ترخيص MIT. شكرًا لمن بنى الأساس.',
+  'about.originalCode': 'الكود الأصلي (Drawnix، Plait Board)',
+  'about.close': 'إغلاق',
 
   // Link popup items
   'popupLink.delLink': 'حذف الرابط',

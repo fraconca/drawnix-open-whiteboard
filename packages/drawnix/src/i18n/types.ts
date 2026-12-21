@@ -97,7 +97,7 @@ export interface Translations {
   'menu.exportImage.png': string;
   'menu.exportImage.jpg': string;
   'menu.cleanBoard': string;
-  'menu.github': string;
+  'menu.about': string;
 
   // Dialog translations
   'dialog.mermaid.title': string;
@@ -126,6 +126,11 @@ export interface Translations {
   'cleanConfirm.description': string;
   'cleanConfirm.cancel': string;
   'cleanConfirm.ok': string;
+  'about.title': string;
+  'about.description': string;
+  'about.credit': string;
+  'about.originalCode': string;
+  'about.close': string;
 
   // Link popup items
   'popupLink.delLink': string;

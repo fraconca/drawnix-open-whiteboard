@@ -91,7 +91,7 @@ const ptBRTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Limpar Quadro',
-  'menu.github': 'GitHub',
+  'menu.about': 'Sobre',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid para lousa',
@@ -120,6 +120,13 @@ const ptBRTranslations: Translations = {
   'cleanConfirm.description': 'Isso vai limpar o quadro inteiro. Deseja continuar?',
   'cleanConfirm.cancel': 'Cancelar',
   'cleanConfirm.ok': 'OK',
+  'about.title': 'lousa',
+  'about.description':
+    'Quadro branco aberto, em português, para desenhar, montar mapas mentais e fluxogramas direto no navegador, sem cadastro. Seu trabalho fica salvo no seu próprio navegador.',
+  'about.credit':
+    'A lousa é mantida por Flávio Conca e nasceu a partir do Drawnix, projeto de código aberto do Plait Board, sob licença MIT. Nosso agradecimento a quem construiu a base.',
+  'about.originalCode': 'Código original (Drawnix, Plait Board)',
+  'about.close': 'Fechar',
 
   // Link popup items
   'popupLink.delLink': 'Excluir Link',
