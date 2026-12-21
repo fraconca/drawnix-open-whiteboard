@@ -40,7 +40,7 @@
   <a href="https://atomgit.com/plait-board/drawnix" target="_blank"><img src="https://atomgit.com/plait-board/drawnix/star/new_badge.svg" alt="AtomGit G-Star" height="54" /></a>
 </div>
 
-[*中文 README*](./README_zh-CN.md)
+[*中文 README*](./README_zh-CN.md) · [*README em português*](./README_pt-BR.md)
 
 > **About this fork:** `drawnix-open-whiteboard` is a fork of [plait-board/drawnix](https://github.com/plait-board/drawnix) maintained by [Flávio Conca](https://github.com/fraconca), with improvements contributed back upstream where they fit. So far: full Brazilian Portuguese (pt-BR) interface translation, and browser-language detection on first load (unsupported languages fall back to English).
 
