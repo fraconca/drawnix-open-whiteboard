@@ -93,7 +93,7 @@ const viTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Xóa bảng',
-  'menu.github': 'GitHub',
+  'menu.about': 'Giới thiệu',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid sang lousa',
@@ -122,6 +122,13 @@ const viTranslations: Translations = {
   'cleanConfirm.description': 'Thao tác này sẽ xóa toàn bộ bảng. Bạn có muốn tiếp tục không?',
   'cleanConfirm.cancel': 'Hủy',
   'cleanConfirm.ok': 'Đồng ý',
+  'about.title': 'lousa',
+  'about.description':
+    'Bảng trắng mở bằng tiếng Bồ Đào Nha, để vẽ, làm sơ đồ tư duy và lưu đồ ngay trong trình duyệt, không cần đăng ký. Công việc của bạn được lưu trong trình duyệt của bạn.',
+  'about.credit':
+    'lousa được duy trì bởi Flávio Conca và phát triển từ Drawnix, dự án mã nguồn mở của Plait Board, theo giấy phép MIT. Cảm ơn những người đã xây dựng nền tảng.',
+  'about.originalCode': 'Mã nguồn gốc (Drawnix, Plait Board)',
+  'about.close': 'Đóng',
 
   // Link popup items
   'popupLink.delLink': 'Xóa liên kết',

@@ -14,12 +14,12 @@ import { Island } from '../../island';
 import { Popover, PopoverContent, PopoverTrigger } from '../../popover/popover';
 import { useState } from 'react';
 import {
+  About,
   CleanBoard,
   OpenFile,
   SaveAsFile,
   SaveAsImage,
   SaveToFile,
-  Socials,
 } from './app-menu-items';
 import { LanguageSwitcherMenu } from './language-switcher-menu';
 import Menu from '../../menu/menu';
@@ -72,7 +72,7 @@ export const AppToolbar = () => {
               <CleanBoard></CleanBoard>
               <MenuSeparator />
               <LanguageSwitcherMenu />
-              <Socials />
+              <About />
             </Menu>
           </PopoverContent>
         </Popover>

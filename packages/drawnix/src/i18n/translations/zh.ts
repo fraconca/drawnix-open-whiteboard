@@ -93,7 +93,7 @@ const zhTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': '清除画布',
-  'menu.github': 'GitHub',
+  'menu.about': '关于',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid 转 lousa',
@@ -122,6 +122,13 @@ const zhTranslations: Translations = {
   'cleanConfirm.description': '这将会清除整个画布。你是否要继续?',
   'cleanConfirm.cancel': '取消',
   'cleanConfirm.ok': '确认',
+  'about.title': 'lousa',
+  'about.description':
+    '一块葡萄牙语的开放白板，可直接在浏览器中绘图、制作思维导图和流程图，无需注册。你的作品保存在自己的浏览器中。',
+  'about.credit':
+    'lousa 由 Flávio Conca 维护，源自 Plait Board 的开源项目 Drawnix，采用 MIT 许可证。感谢构建这一基础的人们。',
+  'about.originalCode': '原始代码（Drawnix，Plait Board）',
+  'about.close': '关闭',
 
   // Link popup items
   'popupLink.delLink': '移除连结',

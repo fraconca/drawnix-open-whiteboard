@@ -93,7 +93,7 @@ const ruTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Очистить доску',
-  'menu.github': 'GitHub',
+  'menu.about': 'О программе',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid в lousa',
@@ -123,6 +123,13 @@ const ruTranslations: Translations = {
   'cleanConfirm.description': 'Это удалит всё содержимое доски. Вы хотите продолжить?',
   'cleanConfirm.cancel': 'Отмена',
   'cleanConfirm.ok': 'ОК',
+  'about.title': 'lousa',
+  'about.description':
+    'Открытая доска на португальском языке для рисунков, ментальных карт и блок-схем прямо в браузере, без регистрации. Работа сохраняется в вашем браузере.',
+  'about.credit':
+    'lousa поддерживается Flávio Conca и выросла из Drawnix, открытого проекта Plait Board под лицензией MIT. Спасибо тем, кто построил основу.',
+  'about.originalCode': 'Исходный код (Drawnix, Plait Board)',
+  'about.close': 'Закрыть',
 
   // Link popup items
   'popupLink.delLink': 'Удалить ссылку',

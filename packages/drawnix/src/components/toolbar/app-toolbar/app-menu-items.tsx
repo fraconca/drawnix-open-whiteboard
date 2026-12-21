@@ -1,9 +1,8 @@
-import { ExportImageIcon, GithubIcon, OpenFileIcon, SaveFileIcon, TrashIcon } from '../../icons';
+import { ExportImageIcon, InfoIcon, OpenFileIcon, SaveFileIcon, TrashIcon } from '../../icons';
 import { useBoard, useListRender } from '@plait-board/react-board';
 import { BoardTransforms, PlaitBoard, PlaitElement, PlaitTheme, Viewport } from '@plait/core';
 import { loadFromJSON, saveAsJSON, saveJSON } from '../../../data/json';
 import MenuItem from '../../menu/menu-item';
-import MenuItemLink from '../../menu/menu-item-link';
 import { saveAsPng, saveAsSvg } from '../../../utils/image';
 import { useDrawnix } from '../../../hooks/use-drawnix';
 import { useI18n } from '../../../i18n';
@@ -192,15 +191,23 @@ export const CleanBoard = () => {
 };
 CleanBoard.displayName = 'CleanBoard';
 
-export const Socials = () => {
+export const About = () => {
+  const { appState, setAppState } = useDrawnix();
+  const { t } = useI18n();
   return (
-    <MenuItemLink
-      icon={GithubIcon}
-      href="https://github.com/plait-board/drawnix"
-      aria-label="GitHub"
+    <MenuItem
+      icon={InfoIcon}
+      data-testid="about-button"
+      onSelect={() => {
+        setAppState({
+          ...appState,
+          openAbout: true,
+        });
+      }}
+      aria-label={t('menu.about')}
     >
-      GitHub
-    </MenuItemLink>
+      {t('menu.about')}
+    </MenuItem>
   );
 };
-Socials.displayName = 'Socials';
+About.displayName = 'About';

@@ -91,7 +91,7 @@ const enTranslations: Translations = {
   'menu.exportImage.png': 'PNG',
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Clear Board',
-  'menu.github': 'GitHub',
+  'menu.about': 'About',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid to lousa',
@@ -120,6 +120,13 @@ const enTranslations: Translations = {
   'cleanConfirm.description': 'This will clear the entire board. Do you want to continue?',
   'cleanConfirm.cancel': 'Cancel',
   'cleanConfirm.ok': 'OK',
+  'about.title': 'lousa',
+  'about.description':
+    'An open whiteboard in Portuguese, for drawing, mind maps and flowcharts right in the browser, no sign-up. Your work is saved in your own browser.',
+  'about.credit':
+    'lousa is maintained by Flávio Conca and grew out of Drawnix, an open source project by Plait Board, under the MIT license. Our thanks to those who built the foundation.',
+  'about.originalCode': 'Original code (Drawnix, Plait Board)',
+  'about.close': 'Close',
 
   // Link popup items
   'popupLink.delLink': 'Delete Link',
