@@ -96,12 +96,12 @@ const zhTranslations: Translations = {
   'menu.github': 'GitHub',
 
   // Dialog translations
-  'dialog.mermaid.title': 'Mermaid 转 Drawnix',
+  'dialog.mermaid.title': 'Mermaid 转 lousa',
   'dialog.mermaid.description': '目前仅支持',
   'dialog.mermaid.flowchart': '流程图',
   'dialog.mermaid.sequence': '序列图',
   'dialog.mermaid.class': '类图',
-  'dialog.mermaid.otherTypes': '。其他类型在 Drawnix 中将以图片呈现。',
+  'dialog.mermaid.otherTypes': '。其他类型在 lousa 中将以图片呈现。',
   'dialog.mermaid.syntax': 'Mermaid 语法',
   'dialog.mermaid.placeholder': '在此处编写 Mermaid 图表定义…',
   'dialog.mermaid.preview': '预览',
@@ -114,8 +114,8 @@ const zhTranslations: Translations = {
   'dialog.error.loadMermaid': '加载 Mermaid 库失败',
 
   // Extra tools menu items
-  'extraTools.mermaidToDrawnix': 'Mermaid 到 Drawnix',
-  'extraTools.markdownToDrawnix': 'Markdown 到 Drawnix',
+  'extraTools.mermaidToDrawnix': 'Mermaid 到 lousa',
+  'extraTools.markdownToDrawnix': 'Markdown 到 lousa',
 
   // Clean confirm dialog
   'cleanConfirm.title': '清除画布',
@@ -178,7 +178,7 @@ const zhTranslations: Translations = {
 
   #### 哇 是个程序员 🤯 ⌨️ 💡 👩 💻`,
 
-  'tutorial.title': 'Drawnix',
+  'tutorial.title': 'lousa',
   'tutorial.description': 'All-in-one 白板，包含思维导图、流程图、自由画笔等',
   'tutorial.dataDescription': '所有数据被存在你的浏览器本地',
   'tutorial.appToolbar': '导出，语言设置，...',

@@ -95,7 +95,7 @@ const arTranslations: Translations = {
   'menu.github': 'غيت هب',
 
   // Dialog translations
-  'dialog.mermaid.title': 'من Mermaid إلى Drawnix',
+  'dialog.mermaid.title': 'من Mermaid إلى lousa',
   'dialog.mermaid.description': 'يدعم حاليًا',
   'dialog.mermaid.flowchart': 'المخططات الانسيابية',
   'dialog.mermaid.sequence': 'مخططات التسلسل',
@@ -113,8 +113,8 @@ const arTranslations: Translations = {
   'dialog.error.loadMermaid': 'فشل في تحميل مكتبة Mermaid',
 
   // Extra tools menu items
-  'extraTools.mermaidToDrawnix': 'من Mermaid إلى Drawnix',
-  'extraTools.markdownToDrawnix': 'من Markdown إلى Drawnix',
+  'extraTools.mermaidToDrawnix': 'من Mermaid إلى lousa',
+  'extraTools.markdownToDrawnix': 'من Markdown إلى lousa',
 
   // Clean confirm dialog
   'cleanConfirm.title': 'مسح اللوحة',
@@ -178,7 +178,7 @@ const arTranslations: Translations = {
   'mind.centralText': 'الموضوع المركزي',
   'mind.abstractNodeText': 'ملخص',
 
-  'tutorial.title': 'Drawnix',
+  'tutorial.title': 'lousa',
   'tutorial.description':
     'سبورة شاملة تتضمن الخرائط الذهنية والمخططات الانسيابية والرسم الحر وغير ذلك',
   'tutorial.dataDescription': 'تُحفظ جميع البيانات محليًا في متصفحك',
