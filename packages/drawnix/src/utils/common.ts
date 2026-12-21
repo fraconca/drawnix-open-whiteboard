@@ -52,6 +52,16 @@ export const boardToImage = (board: PlaitBoard, options: ToImageOptions = {}) =>
   });
 };
 
+// Nome amigável em português para arquivos exportados/salvos,
+// com data e hora locais: lousa-2026-12-21-1917.png
+export const lousaFileName = (extension: string) => {
+  const now = new Date();
+  const pad = (value: number) => value.toString().padStart(2, '0');
+  const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  const time = `${pad(now.getHours())}${pad(now.getMinutes())}`;
+  return `lousa-${date}-${time}.${extension}`;
+};
+
 export function download(blob: Blob | MediaSource, filename: string) {
   const a = document.createElement('a');
   const url = window.URL.createObjectURL(blob);
