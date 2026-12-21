@@ -128,6 +128,9 @@ const ptBRTranslations: Translations = {
     'A lousa é mantida por Flávio Conca e nasceu a partir do Drawnix, projeto de código aberto do Plait Board, sob licença MIT. Nosso agradecimento a quem construiu a base.',
   'about.originalCode': 'Código original (Drawnix, Plait Board)',
   'about.close': 'Fechar',
+  'about.linkedin': 'Flávio Conca no LinkedIn',
+  'about.moreInfo': 'Saiba mais',
+  'about.changelog': 'Atualizações',
   'templates.title': 'Modelos prontos',
   'templates.description':
     'Escolha um modelo para começar. Ele entra no quadro atual, sem apagar o que já está lá, e você edita como quiser.',

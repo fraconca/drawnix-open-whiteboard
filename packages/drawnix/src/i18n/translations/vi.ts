@@ -130,6 +130,9 @@ const viTranslations: Translations = {
     'lousa được duy trì bởi Flávio Conca và phát triển từ Drawnix, dự án mã nguồn mở của Plait Board, theo giấy phép MIT. Cảm ơn những người đã xây dựng nền tảng.',
   'about.originalCode': 'Mã nguồn gốc (Drawnix, Plait Board)',
   'about.close': 'Đóng',
+  'about.linkedin': 'Flávio Conca trên LinkedIn',
+  'about.moreInfo': 'Tìm hiểu thêm',
+  'about.changelog': 'Nhật ký cập nhật',
   'templates.title': 'Mẫu có sẵn',
   'templates.description':
     'Chọn một mẫu để bắt đầu. Mẫu được thêm vào bảng hiện tại mà không xóa gì cả, và bạn có thể chỉnh sửa tự do. Nội dung mẫu bằng tiếng Bồ Đào Nha.',

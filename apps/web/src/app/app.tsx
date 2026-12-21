@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Drawnix, DrawnixToolState, detectLanguage } from '@drawnix/drawnix';
 import { PlaitElement, PlaitTheme, Viewport } from '@plait/core';
 import localforage from 'localforage';
+import { ChangelogPage, SobrePage } from './pages';
 
 type AppValue = {
   children: PlaitElement[];
@@ -28,6 +29,14 @@ localforage.config({
 });
 
 export function App() {
+  // Rotas leves em português; a inicial continua sendo o quadro.
+  const path = window.location.pathname.replace(/\/+$/, '') || '/';
+  if (path === '/sobre') return <SobrePage />;
+  if (path === '/changelog') return <ChangelogPage />;
+  return <BoardApp />;
+}
+
+function BoardApp() {
   const [value, setValue] = useState<AppValue>({ children: [] });
   const [initialToolState, setInitialToolState] = useState<Partial<DrawnixToolState>>();
   const [preference, setPreference] = useState<MainBoardPreference>({

@@ -128,6 +128,9 @@ const enTranslations: Translations = {
     'lousa is maintained by Flávio Conca and grew out of Drawnix, an open source project by Plait Board, under the MIT license. Our thanks to those who built the foundation.',
   'about.originalCode': 'Original code (Drawnix, Plait Board)',
   'about.close': 'Close',
+  'about.linkedin': 'Flávio Conca on LinkedIn',
+  'about.moreInfo': 'Learn more',
+  'about.changelog': 'Changelog',
   'templates.title': 'Ready-made templates',
   'templates.description':
     'Pick a template to start from. It is added to the current board without erasing anything, and you can edit it freely. The template content is in Portuguese.',
