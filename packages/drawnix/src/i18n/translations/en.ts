@@ -92,6 +92,7 @@ const enTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Clear Board',
   'menu.about': 'About',
+  'menu.templates': 'Templates',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid to lousa',
@@ -127,6 +128,20 @@ const enTranslations: Translations = {
     'lousa is maintained by Flávio Conca and grew out of Drawnix, an open source project by Plait Board, under the MIT license. Our thanks to those who built the foundation.',
   'about.originalCode': 'Original code (Drawnix, Plait Board)',
   'about.close': 'Close',
+  'templates.title': 'Ready-made templates',
+  'templates.description':
+    'Pick a template to start from. It is added to the current board without erasing anything, and you can edit it freely. The template content is in Portuguese.',
+  'templates.mindMap.name': 'Mind map',
+  'templates.mindMap.description': 'Central topic with ideas, tasks, deadlines and owners.',
+  'templates.flowchart.name': 'Flowchart',
+  'templates.flowchart.description':
+    'Start, process, decision and end, with a loop back when it does not work.',
+  'templates.orgChart.name': 'Org chart',
+  'templates.orgChart.description': 'Leadership, coordination and teams.',
+  'templates.taskBoard.name': 'Task board',
+  'templates.taskBoard.description': 'To do, doing and done, with example cards.',
+  'templates.error': 'Could not insert the template. Please try again.',
+  'templates.close': 'Close',
 
   // Link popup items
   'popupLink.delLink': 'Delete Link',

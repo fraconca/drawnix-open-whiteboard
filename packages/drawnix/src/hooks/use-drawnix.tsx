@@ -79,6 +79,7 @@ export type DrawnixState = {
   openDialogType: DialogType | null;
   openCleanConfirm: boolean;
   openAbout: boolean;
+  openTemplates: boolean;
   copyTransparent: boolean;
   exportTransparent: boolean;
   linkState?: LinkState | null;

@@ -39,6 +39,7 @@ const createTestingAppState = (overrides: DrawnixTestingAppStateOverrides = {}):
     openDialogType: null,
     openCleanConfirm: false,
     openAbout: false,
+    openTemplates: false,
     copyTransparent: false,
     exportTransparent: false,
     ...stateOverrides,

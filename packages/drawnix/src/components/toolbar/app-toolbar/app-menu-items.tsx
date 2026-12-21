@@ -1,4 +1,11 @@
-import { ExportImageIcon, InfoIcon, OpenFileIcon, SaveFileIcon, TrashIcon } from '../../icons';
+import {
+  ExportImageIcon,
+  InfoIcon,
+  OpenFileIcon,
+  SaveFileIcon,
+  TemplatesIcon,
+  TrashIcon,
+} from '../../icons';
 import { useBoard, useListRender } from '@plait-board/react-board';
 import { BoardTransforms, PlaitBoard, PlaitElement, PlaitTheme, Viewport } from '@plait/core';
 import { loadFromJSON, saveAsJSON, saveJSON } from '../../../data/json';
@@ -190,6 +197,27 @@ export const CleanBoard = () => {
   );
 };
 CleanBoard.displayName = 'CleanBoard';
+
+export const Templates = () => {
+  const { appState, setAppState } = useDrawnix();
+  const { t } = useI18n();
+  return (
+    <MenuItem
+      icon={TemplatesIcon}
+      data-testid="templates-button"
+      onSelect={() => {
+        setAppState({
+          ...appState,
+          openTemplates: true,
+        });
+      }}
+      aria-label={t('menu.templates')}
+    >
+      {t('menu.templates')}
+    </MenuItem>
+  );
+};
+Templates.displayName = 'Templates';
 
 export const About = () => {
   const { appState, setAppState } = useDrawnix();

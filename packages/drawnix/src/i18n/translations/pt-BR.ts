@@ -92,6 +92,7 @@ const ptBRTranslations: Translations = {
   'menu.exportImage.jpg': 'JPG',
   'menu.cleanBoard': 'Limpar Quadro',
   'menu.about': 'Sobre',
+  'menu.templates': 'Modelos',
 
   // Dialog translations
   'dialog.mermaid.title': 'Mermaid para lousa',
@@ -127,6 +128,20 @@ const ptBRTranslations: Translations = {
     'A lousa é mantida por Flávio Conca e nasceu a partir do Drawnix, projeto de código aberto do Plait Board, sob licença MIT. Nosso agradecimento a quem construiu a base.',
   'about.originalCode': 'Código original (Drawnix, Plait Board)',
   'about.close': 'Fechar',
+  'templates.title': 'Modelos prontos',
+  'templates.description':
+    'Escolha um modelo para começar. Ele entra no quadro atual, sem apagar o que já está lá, e você edita como quiser.',
+  'templates.mindMap.name': 'Mapa mental',
+  'templates.mindMap.description': 'Tema central com ideias, tarefas, prazos e responsáveis.',
+  'templates.flowchart.name': 'Fluxograma',
+  'templates.flowchart.description':
+    'Início, processo, decisão e fim, com retorno quando não funciona.',
+  'templates.orgChart.name': 'Organograma',
+  'templates.orgChart.description': 'Direção, coordenação e equipes.',
+  'templates.taskBoard.name': 'Quadro de tarefas',
+  'templates.taskBoard.description': 'A fazer, fazendo e feito, com cartões de exemplo.',
+  'templates.error': 'Não foi possível inserir o modelo. Tente de novo.',
+  'templates.close': 'Fechar',
 
   // Link popup items
   'popupLink.delLink': 'Excluir Link',
