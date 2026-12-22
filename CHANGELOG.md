@@ -17,6 +17,8 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ### Alterado
 
+- Novos favicons e ícones do aplicativo instalável, com o símbolo da
+  lousa desenhado a giz sobre o quadro verde.
 - Repositório renomeado para `lousa-space-opensource`, com os READMEs
   atualizados para o nome novo.
 - Nova capa nos READMEs (inglês e português), com a identidade visual da
