@@ -207,7 +207,7 @@ const ruTranslations: Translations = {
   'mind.centralText': 'Центральная тема',
   'mind.abstractNodeText': 'Резюме',
 
-  'tutorial.title': 'lousa',
+  'tutorial.title': 'lousa.space',
   'tutorial.description':
     'Универсальная доска: майнд-карты, блок-схемы, свободное рисование и многое другое',
   'tutorial.dataDescription': 'Все данные хранятся локально в вашем браузере',

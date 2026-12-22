@@ -15,7 +15,7 @@
  *   em seguida (skipWaiting + clients.claim) e apaga caches
  *   antigos, para ninguém ficar preso numa versão velha.
  */
-const CACHE = 'lousa-v2';
+const CACHE = 'lousa-v3';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -27,6 +27,7 @@ const APP_SHELL = [
   '/favicon.ico',
   '/favicon-16x16.png',
   '/favicon-32x32.png',
+  '/fonts/fredericka-the-great-lousa.woff2',
 ];
 
 self.addEventListener('install', (event) => {
