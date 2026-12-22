@@ -20,6 +20,9 @@ versões de lá são do projeto original e não se confundem com as daqui.
 - Página de atualizações reorganizada no padrão SemVer + Keep a Changelog,
   com versão, data e categorias (Adicionado, Alterado e Corrigido).
 - Versão atual exibida no Sobre do aplicativo e na página /sobre.
+- Registro no README da fronteira de versões: abaixo de 1.0.0, open source
+  neste repositório; a partir da 1.0.0, versão comercial fechada em outro
+  repositório.
 
 ## [0.4.1] - 2026-12-21
 
