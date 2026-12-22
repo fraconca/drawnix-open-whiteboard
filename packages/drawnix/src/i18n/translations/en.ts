@@ -131,6 +131,7 @@ const enTranslations: Translations = {
   'about.linkedin': 'Flávio Conca on LinkedIn',
   'about.moreInfo': 'Learn more',
   'about.changelog': 'Changelog',
+  'about.version': 'Version',
   'templates.title': 'Ready-made templates',
   'templates.description':
     'Pick a template to start from. It is added to the current board without erasing anything, and you can edit it freely. The template content is in Portuguese.',

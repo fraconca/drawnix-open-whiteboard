@@ -132,6 +132,7 @@ const arTranslations: Translations = {
   'about.linkedin': 'Flávio Conca على LinkedIn',
   'about.moreInfo': 'اعرف المزيد',
   'about.changelog': 'سجل التحديثات',
+  'about.version': 'الإصدار',
   'templates.title': 'قوالب جاهزة',
   'templates.description':
     'اختر قالبًا للبدء. يُضاف إلى اللوحة الحالية دون حذف أي شيء، ويمكنك تحريره بحرية. محتوى القالب بالبرتغالية.',

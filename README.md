@@ -145,6 +145,26 @@ Special thanks to the company for its strong support for open source projects, a
   </a>
 </p>
 
+## Versions and licensing
+
+This fork is the home of **lousa**, the Brazilian version maintained at
+[lousa.space](https://lousa.space). Everything below version 1.0.0 is open
+source for the community, in this public repository: the adjustments
+already made (language, ready-made templates, offline support, etc.) and
+the ones still to come before 1.0.0.
+
+From 1.0.0 on, the commercial version of lousa will be closed source,
+developed in a separate repository, and that is the version that will be
+publicly promoted.
+
+The open-source code in this repository is under the MIT license. That
+does not grant any right to use the lousa name, the lousa.space domain or
+the product's visual identity.
+
+Contributions to this repository are made under its same MIT license.
+Credit to the original Drawnix by Plait Board, also MIT, remains as
+stated in this README.
+
 ## License
 
 [MIT License](https://github.com/plait-board/drawnix/blob/master/LICENSE)

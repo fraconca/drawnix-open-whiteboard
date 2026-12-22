@@ -2,6 +2,7 @@ import { Dialog, DialogContent } from '../dialog/dialog';
 import { useDrawnix } from '../../hooks/use-drawnix';
 import './about.scss';
 import { useI18n } from '../../i18n';
+import { LOUSA_VERSION } from '../../version';
 
 export const AboutDialog = ({ container }: { container: HTMLElement | null }) => {
   const { appState, setAppState } = useDrawnix();
@@ -15,6 +16,9 @@ export const AboutDialog = ({ container }: { container: HTMLElement | null }) =>
     >
       <DialogContent className="about" container={container}>
         <h2 className="about__title">{t('about.title')}</h2>
+        <p className="about__version">
+          {t('about.version')} {LOUSA_VERSION}
+        </p>
         <p className="about__description">{t('about.description')}</p>
         <p className="about__description">{t('about.credit')}</p>
         <p className="about__description">

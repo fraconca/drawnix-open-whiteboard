@@ -134,6 +134,7 @@ const ruTranslations: Translations = {
   'about.linkedin': 'Flávio Conca в LinkedIn',
   'about.moreInfo': 'Подробнее',
   'about.changelog': 'История обновлений',
+  'about.version': 'Версия',
   'templates.title': 'Готовые шаблоны',
   'templates.description':
     'Выберите шаблон для начала. Он добавляется на текущую доску, ничего не стирая, и свободно редактируется. Содержимое шаблона на португальском.',

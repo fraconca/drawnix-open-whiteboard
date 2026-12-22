@@ -131,6 +131,7 @@ const ptBRTranslations: Translations = {
   'about.linkedin': 'Flávio Conca no LinkedIn',
   'about.moreInfo': 'Saiba mais',
   'about.changelog': 'Atualizações',
+  'about.version': 'Versão',
   'templates.title': 'Modelos prontos',
   'templates.description':
     'Escolha um modelo para começar. Ele entra no quadro atual, sem apagar o que já está lá, e você edita como quiser.',

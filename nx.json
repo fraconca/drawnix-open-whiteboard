@@ -53,7 +53,7 @@
   "release": {
     "changelog": {
       "workspaceChangelog": true,
-      "file": "CHANGELOG.md",
+      "file": "CHANGELOG.upstream.md",
       "git": {
         "commit": false,
         "tag": false

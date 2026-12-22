@@ -37,6 +37,23 @@ O resultado fica em `dist/apps/web`.
 
 Este projeto é um fork do [Drawnix](https://github.com/plait-board/drawnix), criado pela equipe do Plait Board, e continua sob a mesma licença MIT. Todo o crédito pela ferramenta original é deles; esta versão adiciona a tradução pt-BR, a detecção de idioma e a identidade brasileira por cima do trabalho deles.
 
+## Versões e licença
+
+Tudo abaixo da versão 1.0.0 é open source para a comunidade, neste
+repositório público: os ajustes já feitos (idioma, modelos prontos,
+funcionamento offline etc.) e os que ainda virão antes da 1.0.0.
+
+A partir da 1.0.0, a versão comercial da lousa será fechada, desenvolvida
+em outro repositório, e é essa versão que será divulgada publicamente.
+
+O código aberto deste repositório está sob a licença MIT. Isso não concede
+direito de uso do nome lousa, do domínio lousa.space nem da identidade
+visual do produto.
+
+Contribuições para este repositório são feitas sob a mesma licença MIT
+dele. O crédito ao Drawnix original do Plait Board, também MIT, permanece
+como está na seção acima.
+
 ## Outros READMEs
 
 - [README em inglês](./README.md)

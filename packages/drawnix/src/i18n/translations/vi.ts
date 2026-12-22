@@ -133,6 +133,7 @@ const viTranslations: Translations = {
   'about.linkedin': 'Flávio Conca trên LinkedIn',
   'about.moreInfo': 'Tìm hiểu thêm',
   'about.changelog': 'Nhật ký cập nhật',
+  'about.version': 'Phiên bản',
   'templates.title': 'Mẫu có sẵn',
   'templates.description':
     'Chọn một mẫu để bắt đầu. Mẫu được thêm vào bảng hiện tại mà không xóa gì cả, và bạn có thể chỉnh sửa tự do. Nội dung mẫu bằng tiếng Bồ Đào Nha.',
