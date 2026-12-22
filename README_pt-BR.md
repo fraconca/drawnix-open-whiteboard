@@ -4,7 +4,7 @@
 
 # lousa
 
-**lousa** ([lousa.space](https://lousa.space)) é um quadro branco aberto e gratuito com mapa mental, fluxograma e desenho livre, mantido por [Flávio Conca](https://github.com/fraconca) neste fork: `fraconca/drawnix-open-whiteboard`, baseado no Drawnix, projeto aberto do Plait Board, licença MIT.
+**lousa** ([lousa.space](https://lousa.space)) é um quadro branco aberto e gratuito com mapa mental, fluxograma e desenho livre, mantido por [Flávio Conca](https://github.com/fraconca) neste fork: `fraconca/lousa-space-opensource`, baseado no Drawnix, projeto aberto do Plait Board, licença MIT.
 
 A ideia é simples: quem fala português abre a ferramenta e já trabalha em português, sem precisar caçar configuração de idioma nem cair numa interface em chinês na primeira visita.
 
@@ -22,8 +22,8 @@ As melhorias que fazem sentido para todo mundo são propostas de volta ao projet
 Pré-requisitos: Node.js e npm.
 
 ```bash
-git clone https://github.com/fraconca/drawnix-open-whiteboard.git
-cd drawnix-open-whiteboard
+git clone https://github.com/fraconca/lousa-space-opensource.git
+cd lousa-space-opensource
 git checkout develop
 npm install
 npm start
