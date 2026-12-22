@@ -204,7 +204,7 @@ const ptBRTranslations: Translations = {
   'mind.centralText': 'Tópico Central',
   'mind.abstractNodeText': 'Resumo',
 
-  'tutorial.title': 'lousa',
+  'tutorial.title': 'lousa.space',
   'tutorial.description':
     'Quadro branco tudo-em-um, com mapas mentais, fluxogramas, desenho livre e mais',
   'tutorial.dataDescription': 'Todos os dados ficam salvos localmente no seu navegador',

@@ -17,6 +17,8 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ### Alterado
 
+- Título da tela de abertura passa a ser lousa.space, na fonte
+  Fredericka the Great hospedada no próprio site.
 - Novos favicons e ícones do aplicativo instalável, com o símbolo da
   lousa desenhado a giz sobre o quadro verde.
 - Repositório renomeado para `lousa-space-opensource`, com os READMEs
