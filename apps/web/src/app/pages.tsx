@@ -1,4 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react';
+// Fonte única: a página /changelog lê o CHANGELOG.md da raiz do
+// repositório (Keep a Changelog em pt-BR). Para registrar uma mudança,
+// edite só o CHANGELOG.md; esta página acompanha no próximo deploy.
+import changelogMarkdown from '../../../../CHANGELOG.md?raw';
 
 // Páginas leves em português: /sobre e /changelog.
 // A página inicial continua sendo o quadro, direto, sem login.
@@ -26,11 +30,12 @@ const styles: Record<string, CSSProperties> = {
   title: { fontSize: 40, margin: '0 0 8px', letterSpacing: -0.5 },
   subtitle: { fontSize: 19, color: '#444', margin: '0 0 32px' },
   h2: { fontSize: 22, margin: '36px 0 10px' },
+  h3: { fontSize: 17, margin: '20px 0 8px' },
   p: { margin: '0 0 14px' },
   ul: { margin: '0 0 14px', paddingLeft: 22 },
   link: { color: '#5b4bc4' },
   back: { display: 'inline-block', marginBottom: 28, color: '#5b4bc4', textDecoration: 'none' },
-  date: { color: '#666', fontSize: 15, margin: '28px 0 6px' },
+  date: { color: '#666', fontSize: 15, fontWeight: 400 },
   footer: { marginTop: 56, paddingTop: 20, borderTop: '1px solid #e5e5ef', color: '#555' },
 };
 
@@ -127,56 +132,84 @@ export const SobrePage = () => (
   </Page>
 );
 
-const entries: { date: string; title: string; items: string[] }[] = [
-  {
-    date: '2026-12-21',
-    title: 'Instalável, offline e páginas novas',
-    items: [
-      'A lousa pode ser instalada como aplicativo no celular e no computador.',
-      'Depois da primeira visita, abre e desenha sem internet.',
-      'Arquivos exportados e salvos com nomes em português e data, como lousa-2026-12-21.png.',
-      'Páginas novas: /sobre, explicando o projeto, e esta página de atualizações.',
-    ],
-  },
-  {
-    date: '2026-12-21',
-    title: 'Modelos prontos em português',
-    items: [
-      'Menu Modelos com mapa mental, fluxograma, organograma e quadro de tarefas.',
-      'O modelo entra somando elementos ao quadro atual, sem apagar o seu trabalho.',
-    ],
-  },
-  {
-    date: '2026-12-21',
-    title: 'Nasce a lousa',
-    items: [
-      'A versão brasileira ganhou nome e endereço próprios: lousa.space.',
-      'Item Sobre no menu, com a origem do projeto e o crédito ao código aberto original.',
-    ],
-  },
-  {
-    date: '2026-12-16',
-    title: 'Português completo',
-    items: [
-      'Interface traduzida por completo para português brasileiro.',
-      'O idioma do navegador é detectado na primeira visita; quem não usa um idioma suportado cai no inglês, em vez de abrir em chinês.',
-    ],
-  },
-];
+type ChangelogCategory = { name: string; items: string[] };
+type ChangelogRelease = { version: string; date: string; categories: ChangelogCategory[] };
+
+// Lê as seções "## [versão] - AAAA-MM-DD" do CHANGELOG.md, com as
+// categorias "### Adicionado/Alterado/Corrigido" e os itens "- ...".
+// A seção [Não lançado] fica de fora da página: ela ainda não foi
+// lançada, e a página mostra só o que já entrou na lousa.
+const parseChangelog = (markdown: string): ChangelogRelease[] => {
+  const releases: ChangelogRelease[] = [];
+  let release: ChangelogRelease | null = null;
+  let category: ChangelogCategory | null = null;
+
+  const plainText = (text: string) =>
+    text
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .trim();
+
+  for (const line of markdown.split('\n')) {
+    const releaseMatch = line.match(/^## \[(\d+\.\d+\.\d+)\] - (\d{4}-\d{2}-\d{2})\s*$/);
+    if (releaseMatch) {
+      release = { version: releaseMatch[1], date: releaseMatch[2], categories: [] };
+      releases.push(release);
+      category = null;
+      continue;
+    }
+    if (line.startsWith('## ')) {
+      // Outra seção (ex.: [Não lançado]): não entra na página.
+      release = null;
+      category = null;
+      continue;
+    }
+    if (!release) continue;
+
+    const categoryMatch = line.match(/^### (.+?)\s*$/);
+    if (categoryMatch) {
+      category = { name: categoryMatch[1], items: [] };
+      release.categories.push(category);
+      continue;
+    }
+    if (!category) continue;
+
+    const itemMatch = line.match(/^- (.+)$/);
+    if (itemMatch) {
+      category.items.push(plainText(itemMatch[1]));
+    } else if (line.trim() && category.items.length > 0) {
+      // Linha de continuação de um item quebrado em duas linhas.
+      category.items[category.items.length - 1] += ` ${plainText(line)}`;
+    }
+  }
+
+  return releases.filter((item) => item.categories.some((cat) => cat.items.length > 0));
+};
+
+const releases = parseChangelog(changelogMarkdown);
 
 export const ChangelogPage = () => (
   <Page>
     <h1 style={styles.title}>Atualizações</h1>
-    <p style={styles.subtitle}>O que já entrou na lousa, do mais recente para o mais antigo.</p>
-    {entries.map((entry) => (
-      <section key={entry.date + entry.title}>
-        <p style={styles.date}>{entry.date}</p>
-        <h2 style={{ ...styles.h2, marginTop: 0 }}>{entry.title}</h2>
-        <ul style={styles.ul}>
-          {entry.items.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
+    <p style={styles.subtitle}>
+      O que já entrou na lousa, da versão mais recente para a mais antiga.
+    </p>
+    {releases.map((release) => (
+      <section key={release.version}>
+        <h2 style={styles.h2}>
+          {release.version} <span style={styles.date}>- {release.date}</span>
+        </h2>
+        {release.categories.map((category) => (
+          <div key={category.name}>
+            <h3 style={styles.h3}>{category.name}</h3>
+            <ul style={styles.ul}>
+              {category.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
     ))}
   </Page>
