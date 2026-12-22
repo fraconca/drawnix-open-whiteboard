@@ -66,6 +66,14 @@
         --toast-shadow: 0 8px 24px #00000040;
     }
 
+    &.theme--lousa {
+        --toast-bg-color: #0d2c19;
+        --toast-border-color: #1d4a2e;
+        --toast-text-color: #eeefd9;
+        --toast-description-color: #a9bfa0;
+        --toast-shadow: 0 8px 24px #00000066;
+    }
+
     &.theme--starry {
         --toast-bg-color: #153047;
         --toast-border-color: #284b66;

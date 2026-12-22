@@ -39,7 +39,9 @@ const viTranslations: Translations = {
   'theme.colorful': 'Đầy màu sắc',
   'theme.soft': 'Nhẹ nhàng',
   'theme.retro': 'Cổ điển',
-  'theme.dark': 'Tối',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': 'Chế độ tối',
   'theme.starry': 'Bầu trời sao',
 
   // Colors

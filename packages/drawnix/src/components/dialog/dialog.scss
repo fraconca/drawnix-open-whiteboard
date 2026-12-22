@@ -6,7 +6,7 @@
 
 .Dialog {
     margin: 15px;
-    background-color: white;
+    background-color: var(--island-bg-color, white);
     padding: 15px;
     border-radius: 4px;
 }

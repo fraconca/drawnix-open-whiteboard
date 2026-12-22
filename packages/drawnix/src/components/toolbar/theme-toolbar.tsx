@@ -3,6 +3,7 @@ import classNames from 'classnames';
 import { ATTACHED_ELEMENT_CLASS_NAME, BoardTransforms, ThemeColorMode } from '@plait/core';
 import { Island } from '../island';
 import { useI18n } from '../../i18n';
+import { LOUSA_THEME_MODE } from '../../theme';
 
 export const ThemeToolbar = () => {
   const board = useBoard();
@@ -18,6 +19,7 @@ export const ThemeToolbar = () => {
         value={theme.themeColorMode}
       >
         <option value="default">{t('theme.default')}</option>
+        <option value={LOUSA_THEME_MODE}>{t('theme.lousa')}</option>
         <option value="colorful">{t('theme.colorful')}</option>
         <option value="soft">{t('theme.soft')}</option>
         <option value="retro">{t('theme.retro')}</option>

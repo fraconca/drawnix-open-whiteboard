@@ -39,7 +39,9 @@ const ptBRTranslations: Translations = {
   'theme.colorful': 'Colorido',
   'theme.soft': 'Suave',
   'theme.retro': 'Retrô',
-  'theme.dark': 'Escuro',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': 'Modo escuro',
   'theme.starry': 'Estrelado',
 
   // Colors

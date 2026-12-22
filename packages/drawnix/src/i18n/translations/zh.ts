@@ -39,7 +39,9 @@ const zhTranslations: Translations = {
   'theme.colorful': '缤纷',
   'theme.soft': '柔和',
   'theme.retro': '复古',
-  'theme.dark': '暗夜',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': '深色模式',
   'theme.starry': '星空',
 
   // Colors

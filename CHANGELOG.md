@@ -15,7 +15,17 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ## [Não lançado]
 
+### Adicionado
+
+- Tema Lousa, o verde de lousa de sala de aula: com o navegador em modo
+  escuro, a lousa já abre nele, e o botão de modo escuro na barra
+  superior liga e desliga. O tema também pode ser escolhido no menu de
+  temas, e a escolha feita à mão é lembrada nas próximas visitas.
+
 ### Alterado
+
+- O tema escuro preto foi renomeado para Chalkboard e continua
+  disponível no menu de temas.
 
 - Página de atualizações reorganizada no padrão SemVer + Keep a Changelog,
   com versão, data e categorias (Adicionado, Alterado e Corrigido).

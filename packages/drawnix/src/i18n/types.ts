@@ -44,6 +44,8 @@ export interface Translations {
   'theme.soft': string;
   'theme.retro': string;
   'theme.dark': string;
+  'theme.lousa': string;
+  'theme.darkMode': string;
   'theme.starry': string;
 
   // Colors
