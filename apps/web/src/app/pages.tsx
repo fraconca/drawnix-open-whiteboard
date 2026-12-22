@@ -4,6 +4,16 @@ import type { CSSProperties, ReactNode } from 'react';
 // A página inicial continua sendo o quadro, direto, sem login.
 
 const styles: Record<string, CSSProperties> = {
+  // O CSS global trava html/body/#root com overflow hidden para o quadro
+  // não rolar; as páginas de texto rolam dentro deste contêiner próprio.
+  scroll: {
+    height: '100dvh',
+    overflowY: 'auto',
+    overflowX: 'hidden',
+    WebkitOverflowScrolling: 'touch',
+    overscrollBehavior: 'contain',
+    touchAction: 'pan-y',
+  },
   page: {
     maxWidth: 720,
     margin: '0 auto',
@@ -25,24 +35,28 @@ const styles: Record<string, CSSProperties> = {
 };
 
 const Page = ({ children }: { children: ReactNode }) => (
-  <main style={styles.page}>
-    <a style={styles.back} href="/">
-      ← Voltar para a lousa
-    </a>
-    {children}
-    <footer style={styles.footer}>
-      <p style={styles.p}>
-        lousa ·{' '}
-        <a style={styles.link} href="/sobre">
-          Sobre
-        </a>{' '}
-        ·{' '}
-        <a style={styles.link} href="/changelog">
-          Atualizações
-        </a>
-      </p>
-    </footer>
-  </main>
+  // tabIndex/autoFocus: o teclado (PageDown, setas, espaço) rola este
+  // contêiner, já que o documento em si está travado para o quadro.
+  <div style={styles.scroll} tabIndex={-1} autoFocus>
+    <main style={styles.page}>
+      <a style={styles.back} href="/">
+        ← Voltar para a lousa
+      </a>
+      {children}
+      <footer style={styles.footer}>
+        <p style={styles.p}>
+          lousa ·{' '}
+          <a style={styles.link} href="/sobre">
+            Sobre
+          </a>{' '}
+          ·{' '}
+          <a style={styles.link} href="/changelog">
+            Atualizações
+          </a>
+        </p>
+      </footer>
+    </main>
+  </div>
 );
 
 export const SobrePage = () => (
