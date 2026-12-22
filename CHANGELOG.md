@@ -15,7 +15,15 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ## [Não lançado]
 
+### Adicionado
+
+- Imagem de prévia ao compartilhar o link da lousa, para a capa
+  aparecer no WhatsApp e nas redes sociais.
+
 ### Alterado
+
+- Cor de tema do aplicativo instalável passa a ser o verde do quadro
+  da lousa.
 
 - Título da tela de abertura passa a ser lousa.space, na fonte
   Fredericka the Great hospedada no próprio site.

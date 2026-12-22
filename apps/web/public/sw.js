@@ -15,7 +15,7 @@
  *   em seguida (skipWaiting + clients.claim) e apaga caches
  *   antigos, para ninguém ficar preso numa versão velha.
  */
-const CACHE = 'lousa-v3';
+const CACHE = 'lousa-v4';
 const APP_SHELL = [
   '/',
   '/index.html',
