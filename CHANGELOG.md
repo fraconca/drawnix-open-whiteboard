@@ -19,6 +19,7 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 - Página de atualizações reorganizada no padrão SemVer + Keep a Changelog,
   com versão, data e categorias (Adicionado, Alterado e Corrigido).
+- Versão atual exibida no Sobre do aplicativo e na página /sobre.
 
 ## [0.4.1] - 2026-12-21
 

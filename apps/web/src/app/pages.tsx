@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from 'react';
 // repositório (Keep a Changelog em pt-BR). Para registrar uma mudança,
 // edite só o CHANGELOG.md; esta página acompanha no próximo deploy.
 import changelogMarkdown from '../../../../CHANGELOG.md?raw';
+import { LOUSA_VERSION } from '@drawnix/drawnix';
 
 // Páginas leves em português: /sobre e /changelog.
 // A página inicial continua sendo o quadro, direto, sem login.
@@ -31,6 +32,7 @@ const styles: Record<string, CSSProperties> = {
   subtitle: { fontSize: 19, color: '#444', margin: '0 0 32px' },
   h2: { fontSize: 22, margin: '36px 0 10px' },
   h3: { fontSize: 17, margin: '20px 0 8px' },
+  version: { color: '#666', fontSize: 15, margin: '-20px 0 32px' },
   p: { margin: '0 0 14px' },
   ul: { margin: '0 0 14px', paddingLeft: 22 },
   link: { color: '#5b4bc4' },
@@ -71,6 +73,7 @@ export const SobrePage = () => (
       Quadro branco aberto, em português, direto no navegador. A página inicial é o quadro: abriu,
       desenhou. Sem cadastro, sem login obrigatório.
     </p>
+    <p style={styles.version}>Versão {LOUSA_VERSION}</p>
 
     <h2 style={styles.h2}>O que é gratuito</h2>
     <p style={styles.p}>

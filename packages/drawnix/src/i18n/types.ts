@@ -135,6 +135,7 @@ export interface Translations {
   'about.linkedin': string;
   'about.moreInfo': string;
   'about.changelog': string;
+  'about.version': string;
   'templates.title': string;
   'templates.description': string;
   'templates.mindMap.name': string;

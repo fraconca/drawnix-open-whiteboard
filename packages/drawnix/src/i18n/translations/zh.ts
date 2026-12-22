@@ -133,6 +133,7 @@ const zhTranslations: Translations = {
   'about.linkedin': 'Flávio Conca 的 LinkedIn',
   'about.moreInfo': '了解更多',
   'about.changelog': '更新日志',
+  'about.version': '版本',
   'templates.title': '现成模板',
   'templates.description':
     '选择一个模板开始。它会添加到当前画板，不会删除已有内容，可自由编辑。模板内容为葡萄牙语。',
