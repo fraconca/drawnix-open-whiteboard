@@ -15,6 +15,8 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ## [Não lançado]
 
+## [0.5.0] - 2026-12-21
+
 ### Adicionado
 
 - Tema Lousa, o verde de lousa de sala de aula: com o navegador em modo
