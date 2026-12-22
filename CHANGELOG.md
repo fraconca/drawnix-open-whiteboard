@@ -17,6 +17,8 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ### Alterado
 
+- Repositório renomeado para `lousa-space-opensource`, com os READMEs
+  atualizados para o nome novo.
 - Nova capa nos READMEs (inglês e português), com a identidade visual da
   fase aberta da lousa, válida até antes da 1.0.0.
 
