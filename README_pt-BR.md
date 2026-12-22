@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/lousa-space-cover.svg" alt="Lousa Space — quadro branco aberto para educadores" width="100%" />
+</p>
+
 # lousa
 
 **lousa** ([lousa.space](https://lousa.space)) é um quadro branco aberto e gratuito com mapa mental, fluxograma e desenho livre, mantido por [Flávio Conca](https://github.com/fraconca) neste fork: `fraconca/drawnix-open-whiteboard`, baseado no Drawnix, projeto aberto do Plait Board, licença MIT.
