@@ -212,6 +212,13 @@
       }
     }
 
+    @at-root .drawnix.theme--lousa#{&} {
+      --background: var(--color-surface-high);
+      &:hover {
+        --background: #1d4a2e;
+      }
+    }
+
     svg {
       width: var(--lg-icon-size);
       height: var(--lg-icon-size);

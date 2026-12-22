@@ -48,6 +48,9 @@ import type { Language } from './i18n/types';
 import { Tutorial } from './components/tutorial';
 import { LASER_POINTER_CLASS_NAME } from './utils/laser-pointer';
 import { Toast, useToast } from './components/toast/toast';
+import { LousaThemeColor, registerLousaTheme } from './theme';
+
+registerLousaTheme();
 
 export type DrawnixProps = {
   value: PlaitElement[];
@@ -63,7 +66,7 @@ export type DrawnixProps = {
   onSelectionChange?: (selection: Selection | null) => void;
   onValueChange?: (value: PlaitElement[]) => void;
   onViewportChange?: (value: Viewport) => void;
-  onThemeChange?: (value: ThemeColorMode) => void;
+  onThemeChange?: (value: ThemeColorMode | string) => void;
   onToolStateChange?: (toolState: DrawnixToolState) => void;
   onPreferenceChange?: (preference: {
     copyTransparent: boolean;
@@ -108,7 +111,7 @@ export const Drawnix: React.FC<DrawnixProps> = ({
     readonly: false,
     hideScrollbar: true,
     disabledScrollOnNonFocus: false,
-    themeColors: MindThemeColors,
+    themeColors: [...MindThemeColors, LousaThemeColor],
   };
 
   const [appState, setAppState] = useState<DrawnixState>(() => {
@@ -128,7 +131,9 @@ export const Drawnix: React.FC<DrawnixProps> = ({
   });
 
   const [board, setBoard] = useState<DrawnixBoard | null>(null);
-  const [themeColorMode, setThemeColorMode] = useState<ThemeColorMode>(
+  // String porque o tema Lousa é um modo próprio ('lousa'), fora do
+  // enum ThemeColorMode do Plait.
+  const [themeColorMode, setThemeColorMode] = useState<ThemeColorMode | string>(
     theme?.themeColorMode || ThemeColorMode.default
   );
   const { toast, showToast } = useToast();

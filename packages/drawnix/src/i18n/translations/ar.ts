@@ -38,7 +38,9 @@ const arTranslations: Translations = {
   'theme.colorful': 'ملون',
   'theme.soft': 'ناعم',
   'theme.retro': 'كلاسيكي',
-  'theme.dark': 'داكن',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': 'الوضع الداكن',
   'theme.starry': 'ليلي',
 
   // Colors

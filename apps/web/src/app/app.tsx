@@ -1,6 +1,13 @@
-import { useState, useEffect } from 'react';
-import { Drawnix, DrawnixToolState, detectLanguage } from '@drawnix/drawnix';
-import { PlaitElement, PlaitTheme, Viewport } from '@plait/core';
+import { useState, useEffect, useRef } from 'react';
+import { Drawnix, DrawnixToolState, detectLanguage, LOUSA_THEME_MODE } from '@drawnix/drawnix';
+import {
+  BoardTransforms,
+  PlaitBoard,
+  PlaitElement,
+  PlaitTheme,
+  ThemeColorMode,
+  Viewport,
+} from '@plait/core';
 import localforage from 'localforage';
 import { ChangelogPage, SobrePage } from './pages';
 
@@ -16,6 +23,10 @@ type MainBoardPreference = {
   language: Language;
   copyTransparent: boolean;
   exportTransparent: boolean;
+  // Tema escolhido à mão (botão de modo escuro ou menu de temas).
+  // Sem este campo, vale o modo do navegador: escuro abre no tema
+  // Lousa, claro abre no quadro branco.
+  themeMode?: string;
 };
 
 const MAIN_BOARD_CONTENT_KEY = 'main_board_content';
@@ -45,6 +56,10 @@ function BoardApp() {
     exportTransparent: false,
   });
   const [loaded, setLoaded] = useState(false);
+  const [themeMode, setThemeMode] = useState<string>(ThemeColorMode.default);
+  const boardRef = useRef<PlaitBoard | null>(null);
+  const explicitThemeModeRef = useRef<string | undefined>(undefined);
+  const autoThemeChangeRef = useRef(false);
 
   const [tutorial, setTutorial] = useState(false);
 
@@ -75,13 +90,58 @@ function BoardApp() {
       if (storedToolState) {
         setInitialToolState(storedToolState as Partial<DrawnixToolState>);
       }
-      if (storedPreference) {
-        setPreference(storedPreference as MainBoardPreference);
+      const storedThemeMode = (storedData as AppValue | null)?.theme?.themeColorMode as
+        | string
+        | undefined;
+      const preference = storedPreference as MainBoardPreference | null;
+      if (preference) {
+        setPreference(preference);
       }
+      // Quem manda no tema inicial: a escolha manual salva; depois, um
+      // tema diferente do padrão já salvo no quadro (escolha de antes
+      // desta função existir, que passa a valer como preferência);
+      // por fim, o modo do navegador.
+      let initialThemeMode: string;
+      if (preference?.themeMode) {
+        explicitThemeModeRef.current = preference.themeMode;
+        initialThemeMode = preference.themeMode;
+      } else if (
+        storedThemeMode &&
+        storedThemeMode !== ThemeColorMode.default &&
+        storedThemeMode !== LOUSA_THEME_MODE
+      ) {
+        explicitThemeModeRef.current = storedThemeMode;
+        initialThemeMode = storedThemeMode;
+        updatePreference({ themeMode: storedThemeMode });
+      } else {
+        initialThemeMode = window.matchMedia('(prefers-color-scheme: dark)').matches
+          ? LOUSA_THEME_MODE
+          : ThemeColorMode.default;
+      }
+      setThemeMode(initialThemeMode);
       setLoaded(true);
     };
     loadData();
   }, []);
+  // Sem escolha manual salva, o tema acompanha o navegador ao vivo:
+  // ligou o modo escuro do sistema, a lousa entra no verde; desligou,
+  // volta ao quadro branco. A troca automática não vira preferência.
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = (event: MediaQueryListEvent) => {
+      if (explicitThemeModeRef.current || !boardRef.current) {
+        return;
+      }
+      const nextThemeMode = event.matches ? LOUSA_THEME_MODE : ThemeColorMode.default;
+      if (boardRef.current.theme.themeColorMode !== nextThemeMode) {
+        autoThemeChangeRef.current = true;
+        BoardTransforms.updateThemeColor(boardRef.current, nextThemeMode as ThemeColorMode);
+      }
+    };
+    media.addEventListener('change', onChange);
+    return () => media.removeEventListener('change', onChange);
+  }, []);
+
   if (!loaded) {
     return null;
   }
@@ -89,12 +149,22 @@ function BoardApp() {
     <Drawnix
       value={value.children}
       viewport={value.viewport}
-      theme={value.theme}
+      theme={{ themeColorMode: themeMode as ThemeColorMode }}
       initialToolState={initialToolState}
       initialLanguage={preference.language}
       initialPreference={{
         copyTransparent: preference.copyTransparent,
         exportTransparent: preference.exportTransparent,
+      }}
+      onThemeChange={(mode) => {
+        setThemeMode(mode);
+        if (autoThemeChangeRef.current) {
+          autoThemeChangeRef.current = false;
+          return;
+        }
+        // Troca feita à mão: vira preferência e vence o navegador.
+        explicitThemeModeRef.current = mode;
+        updatePreference({ themeMode: mode });
       }}
       onLanguageChange={(language) => {
         updatePreference({ language });
@@ -114,7 +184,8 @@ function BoardApp() {
         localforage.setItem(MAIN_BOARD_TOOL_STATE_KEY, toolState);
       }}
       tutorial={tutorial}
-      afterInit={(_board) => {
+      afterInit={(board) => {
+        boardRef.current = board;
         console.log('board initialized');
       }}
     ></Drawnix>

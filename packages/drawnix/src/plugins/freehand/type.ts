@@ -33,6 +33,12 @@ export const FreehandThemeColors = {
     strokeColor: '#42ABE5',
     fill: 'none',
   },
+  // Tema Lousa (modo próprio, fora do enum do Plait): traço livre novo
+  // nasce no mesmo branco-giz das setas.
+  lousa: {
+    strokeColor: '#f0f0f0',
+    fill: 'none',
+  },
 };
 
 export enum FreehandShape {

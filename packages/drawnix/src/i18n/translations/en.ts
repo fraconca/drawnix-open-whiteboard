@@ -39,7 +39,9 @@ const enTranslations: Translations = {
   'theme.colorful': 'Colorful',
   'theme.soft': 'Soft',
   'theme.retro': 'Retro',
-  'theme.dark': 'Dark',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': 'Dark mode',
   'theme.starry': 'Starry',
 
   // Colors

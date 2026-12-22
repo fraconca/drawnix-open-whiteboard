@@ -39,7 +39,9 @@ const ruTranslations: Translations = {
   'theme.colorful': 'Красочная',
   'theme.soft': 'Мягкая',
   'theme.retro': 'Старинная',
-  'theme.dark': 'Тёмная',
+  'theme.dark': 'Chalkboard',
+  'theme.lousa': 'Lousa',
+  'theme.darkMode': 'Тёмный режим',
   'theme.starry': 'Звёздная',
 
   // Colors

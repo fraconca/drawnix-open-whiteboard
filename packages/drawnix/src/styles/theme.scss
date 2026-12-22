@@ -88,3 +88,74 @@
 
   --default-border-color: var(--color-surface-high);
 }
+
+// Tema Lousa: verde de lousa de sala de aula. Fundo do quadro #0f2015,
+// menus #0d2c19, textos #eeefd9. As demais variáveis são adaptações de
+// contraste a partir dessas três cores, para ícones, hover, selecionado,
+// popovers e modais continuarem legíveis sobre o verde.
+.drawnix.theme--lousa {
+  color-scheme: dark;
+  color: #eeefd9;
+  background-color: #0f2015;
+
+  .board-host-svg {
+    background-color: #0f2015;
+  }
+
+  --island-bg-color: #0d2c19;
+  --island-border-color: #1d4a2e;
+  --shadow-island: 0 0 16px #00000066;
+  --dialog-border-color: #1d4a2e;
+  --color-on-surface: #eeefd9;
+  --text-primary-color: #eeefd9;
+  --icon-fill-color: #eeefd9;
+  --keybinding-color: #a9bfa0;
+  --color-disabled: #6f8a6d;
+  --focus-highlight-color: #2e6b45;
+
+  --color-surface-high: #17402a;
+  --color-surface-mid: #123620;
+  --color-surface-low: #0f2f1e;
+  --color-surface-lowest: #0d2c19;
+  --color-surface-primary-container: rgba(238, 239, 217, 0.16);
+  --color-on-primary-container: #eeefd9;
+  --button-hover-bg: #17402a;
+  --button-active-bg: #1d4a2e;
+  --button-active-border: #a8d8b0;
+  --default-border-color: #1d4a2e;
+  --color-border-outline: #3f7a55;
+  --color-border-outline-variant: #245c3a;
+
+  --color-primary: #8fd0a0;
+  --color-primary-darker: #6fb583;
+  --color-primary-darkest: #4f9468;
+  --color-primary-light: #17402a;
+  --color-primary-light-darker: #1d4a2e;
+  --color-primary-hover: #a8d8b0;
+  --color-brand-hover: #a8d8b0;
+  --color-brand-active: #a8d8b0;
+  --link-color: #a8d8b0;
+
+  --color-gray-10: #123620;
+  --color-gray-20: #1d4a2e;
+  --color-gray-30: #2e6b45;
+  --color-gray-40: #8aa583;
+  --color-gray-50: #a9bfa0;
+  --color-gray-60: #c9d6b8;
+  --color-gray-70: #d8e2c6;
+  --color-gray-80: #e4ead2;
+  --color-gray-85: #e9eedb;
+  --color-gray-90: #eeefd9;
+  --color-gray-100: #f4f6e8;
+
+  .drawnix-tutorial {
+    p,
+    .brand-tooltip {
+      color: #a9bfa0;
+    }
+    .brand-title,
+    .brand-description {
+      color: #eeefd9;
+    }
+  }
+}
