@@ -15,6 +15,8 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ## [Não lançado]
 
+## [0.6.0] - 2026-12-24
+
 ### Adicionado
 
 - Imagem de prévia ao compartilhar o link da lousa, para a capa
@@ -33,6 +35,10 @@ versões de lá são do projeto original e não se confundem com as daqui.
   atualizados para o nome novo.
 - Nova capa nos READMEs (inglês e português), com a identidade visual da
   fase aberta da lousa, válida até antes da 1.0.0.
+
+### Removido
+
+- Logos antigos do Drawnix que restavam sem uso no repositório.
 
 ## [0.5.0] - 2026-12-21
 
