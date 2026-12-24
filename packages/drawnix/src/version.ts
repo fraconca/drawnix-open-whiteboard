@@ -2,4 +2,4 @@
 // página /sobre. A cada lançamento, atualize esta constante junto com o
 // CHANGELOG.md da raiz do repositório, fechando a seção [Não lançado]
 // na nova versão datada.
-export const LOUSA_VERSION = '0.5.0';
+export const LOUSA_VERSION = '0.6.0';
